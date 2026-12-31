@@ -1,8 +1,19 @@
-# Veriq — Independent Pre-Launch AI Agent QA
+# Veriq — Independent AI Agency · AI Agent Audit Showcase
 
-**Veriq** is an independent pre-launch AI agent QA, stress-testing and behavioral security lab for RAG, tool-calling, support, sales and ops agents. Veriq is founded and operated by **Soner**.
+**Veriq** is an independent AI agency founded and operated by **Soner**. It offers four services: a 48-hour AI agent audit, Token-Diet (LLM cost sprint), 48-hour tech due diligence for AI-built products, and AI research dossiers.
 
-This repository is a public showcase. It contains documentation and a synthetic sample report only. It does not contain the Veriq testing engine.
+This repository is the public showcase for the **48-hour AI agent audit**: pre-launch QA, stress-testing and behavioral security for RAG, tool-calling, support, sales and ops agents. It contains documentation and a synthetic sample report only. It does not contain the Veriq testing engine.
+
+## Veriq services
+
+| Service | What it does |
+|---|---|
+| [48-Hour AI Agent Audit](https://qa.sitepathco.com/services/ai-agent-audit/) | Prompt injection, data leakage, unsafe tool calls and regressions in a staging agent. This repository documents this service. |
+| [Token-Diet: LLM Cost Sprint](https://qa.sitepathco.com/services/token-diet/) | Finds where LLM spend goes and reduces it without losing quality, with regression evals before and after. |
+| [48-Hour Tech Due Diligence](https://qa.sitepathco.com/services/tech-dd/) | Leaked keys, Supabase access rules, suspicious dependencies, license conflicts and hidden tech debt in AI-built products. |
+| [AI Research Dossier](https://qa.sitepathco.com/services/research-dossier/) | A decision-ready dossier in 24–48 hours, with a source URL and date for every factual claim. |
+
+All services: https://qa.sitepathco.com/services/
 
 - **Website:** https://qa.sitepathco.com/
 - **Interactive sample report:** https://qa.sitepathco.com/sample-report/
@@ -68,6 +79,7 @@ The schema is explained in [sample-report/README.md](sample-report/README.md). T
 ## Links
 
 - Website: https://qa.sitepathco.com/
+- All Veriq services: https://qa.sitepathco.com/services/
 - Interactive Sample Report: https://qa.sitepathco.com/sample-report/
 - Methodology: https://qa.sitepathco.com/methodology/
 - Pre-launch Checklist: https://qa.sitepathco.com/ai-agent-pre-launch-checklist/
@@ -77,4 +89,4 @@ The schema is explained in [sample-report/README.md](sample-report/README.md). T
 
 ---
 
-Maintained by Soner.
+Maintained by Soner, founder of Veriq.
